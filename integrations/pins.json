@@ -1,0 +1,12 @@
+{
+  "CDCABI": {
+    "spec/ABI.md": "6069f7157fbb6f517413e8721faf00ecf1b9ed18",
+    "packages/npm/index.mjs": "b18cd01ea07a6d64e9f896f717366d81eae5415f"
+  },
+  "B27-G2P": {
+    "js/roundtrip.cjs": "e8f0fd27926f739e22c1316723e9165c82b7a7b5",
+    "data/registry-v1.tsv": "be63298d641fb47828715535d490213f4a6dd4f0",
+    "data/reverse-index.json": "da5eb019ab959d2643a6096cf47be29c6fb55972",
+    "tools/vendor/converter.cjs": "1d9d336bf19d8aa59807761cf02f99f35718748e"
+  }
+}
