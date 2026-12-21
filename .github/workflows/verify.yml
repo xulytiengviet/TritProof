@@ -41,3 +41,32 @@ jobs:
           node-version: '22'
       - run: python tests/test_core.py
       - run: node tests/test_js.mjs
+  upstream:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: xulytiengviet/CDCABI
+          ref: bf98704ac436be91fb0a480ce205486d954d99d5
+          path: _upstream/CDCABI
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: xulytiengviet/B27-G2P
+          ref: 41c727e6f26df0cf50de259ace1e0553fe2646f5
+          path: _upstream/B27-G2P
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate locked upstream implementations
+        run: |
+          set -o pipefail
+          node integrations/check-upstream.mjs _upstream/CDCABI _upstream/B27-G2P | tee upstream-evidence.json
+        shell: bash
+      - uses: actions/upload-artifact@v4
+        with:
+          name: upstream-evidence
+          path: upstream-evidence.json

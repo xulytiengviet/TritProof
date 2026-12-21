@@ -42,6 +42,7 @@ TritLang, BL, HAIF, TritCore and other consumers can use the same contract,
 but upstream production binaries are not yet certified.
 
 ## Evidence
+[Recorded reference CI results](spec/EVIDENCE.md). The upstream job checks the exact committed revisions from the pin manifest.
 The tool does not equate passing tests with formal proof. The Lean file models
 the arithmetic, raw-byte envelope and addition rewrite; it does not prove
 the compiled C, JS, Python or upstream implementations. No production security

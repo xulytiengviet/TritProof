@@ -19,6 +19,7 @@ function cleanCheckout(root){
   return child.execFileSync("git",["-C",root,"rev-parse","HEAD"],{encoding:"utf8"}).trim();
 }
 let cdcCommit=cleanCheckout(cdc), b27Commit=cleanCheckout(b27);
+assert.equal(cdcCommit,spec.commits.CDCABI);assert.equal(b27Commit,spec.commits['B27-G2P']);
 for(const [file,sha] of Object.entries(spec.CDCABI))gitBlob(cdc,file,sha);
 for(const [file,sha] of Object.entries(spec["B27-G2P"]))gitBlob(b27,file,sha);
 const c=await import(pathToFileURL(path.resolve(cdc,"packages/npm/index.mjs")));

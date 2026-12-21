@@ -8,5 +8,9 @@
     "data/registry-v1.tsv": "be63298d641fb47828715535d490213f4a6dd4f0",
     "data/reverse-index.json": "da5eb019ab959d2643a6096cf47be29c6fb55972",
     "tools/vendor/converter.cjs": "1d9d336bf19d8aa59807761cf02f99f35718748e"
+  },
+  "commits": {
+    "CDCABI": "bf98704ac436be91fb0a480ce205486d954d99d5",
+    "B27-G2P": "41c727e6f26df0cf50de259ace1e0553fe2646f5"
   }
 }
